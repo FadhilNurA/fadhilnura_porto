@@ -172,26 +172,25 @@ export const PROJECTS_DATA: Project[] = [
 export const EXPERIENCE_TIMELINE: Experience[] = [
   {
     id: 'gorgemilang_exp',
-    role: 'Lead Programmer',
+    role: 'Lead Programmer (Contract)',
     company: 'Gor Gemilang Condet',
-    period: '2024 - Present',
+    period: 'February 2026 - Now',
     description: [
-      'Engineered and scaled the high-demand court booking API and calendar state engine, resolving multi-booking overlap bugs completely.',
-      'Slashed database query overheads by 40% through indexing optimizations and custom cached state views in Supabase.',
-      'Supervised a cross-functional agile design team of developers to refine customer invoices and receipt generation modules.'
+      'Led the end-to-end full-stack development of an integrated sports court booking and sports equipment store inventory management system.',
+      'Architected and optimized relational database schemas to efficiently handle complex reservation logic, eliminating double-booking risks.',
+      'Implemented responsive user interfaces and seamless backend services, delivering a production-ready solution that optimized daily business operations for the client.'
     ],
     tags: ['Spring Boot', 'Vue.js', 'Supabase', 'Agile Scrum'],
     type: 'professional'
   },
   {
     id: 'sreui_exp',
-    role: 'Web Developer',
+    role: 'Web Developer (Contract)',
     company: 'SRE UI (Society of Renewable Energy UI)',
-    period: '2023 - 24',
+    period: 'April 2025 - June 2025',
     description: [
-      'Developed interactive renewable energy calculators and high-performance charts visualizing energy indicators across regional test spots.',
-      'Maintained the official organization web portal, reaching out to 4,000+ national energy advocates and carbon offset participants.',
-      'Integrated frictionless animations and micro-interactions using framer-motion library to boost visitor retention rate by 34%.'
+      'Developed and maintained high-performance static websites, ensuring fast load times and optimal user experience across all devices.',
+      'Implemented responsive UI designs and interactive elements using modern HTML, CSS, and JavaScript, enhancing overall site accessibility and engagement.'
     ],
     tags: ['React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
     type: 'professional'
@@ -200,11 +199,10 @@ export const EXPERIENCE_TIMELINE: Experience[] = [
     id: 'fuki_exp',
     role: 'Staff PSDM',
     company: 'Fuki Fasilkom UI (Forum Ukhuwah & Kajian Islam)',
-    period: '2023 - 25',
+    period: 'July 2025 - January 2026',
     description: [
-      'Spearheaded internal human resource development strategies, optimizing recruitment steps and training programs for Computer Science cohorts.',
-      'Managed structural talent databases tracking participation index metrics, and formulated objective skill upgrades for leadership paths.',
-      'Coordinated the deployment and promotion of internal learning materials and community projects.'
+      'Responsible for designing and executing strategic development programs to enhance the capacity and soft skills of organization members.',
+      'Conduct regular performance tracking and evaluation to ensure the alignment of member development with the organization\'s overarching goals.'
     ],
     tags: ['Leadership', 'Strategic Planning', 'People Analytics', 'Community'],
     type: 'organization'

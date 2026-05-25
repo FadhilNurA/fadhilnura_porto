@@ -119,20 +119,7 @@ export default function TechStack() {
                 </p>
               </div>
 
-              {/* Progress metric */}
-              <div>
-                <div className="flex justify-between items-center text-[10px] font-mono text-gray-500 mb-1.5">
-                  <span>Proficiency index</span>
-                  <span className="text-emerald-400 tracking-wider font-bold">{(skill.proficiencyLevel * 20)}%</span>
-                </div>
-                {/* Progress bar container */}
-                <div className="h-1 bg-white/5 rounded-full overflow-hidden w-full">
-                  <div 
-                    className="h-full bg-gradient-to-r from-emerald-500 to-emerald-300 transition-all duration-1000"
-                    style={{ width: `${skill.proficiencyLevel * 20}%` }}
-                  />
-                </div>
-              </div>
+
             </div>
           ))}
         </div>
